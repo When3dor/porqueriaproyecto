@@ -14,6 +14,7 @@ import javax.swing.JOptionPane;
  *
  * @author jonat
  */
+//aca esta el inodoro que habla
 public class DynamicButtoms extends javax.swing.JFrame {
 
     JButton vectBotones[] = new JButton[72];
@@ -35,7 +36,7 @@ public class DynamicButtoms extends javax.swing.JFrame {
     public DynamicButtoms() {
         initComponents();
     }
-
+    
     public class MyButtonListener implements ActionListener {
 
         @Override
